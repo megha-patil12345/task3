@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Portfolio Website</title>
+
+    <!-- CSS File -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#resume">Resume</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn"
+                    aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        <div class="home-content">
+            <h1>Hello, I'm <span>Your Name</span></h1>
+
+            <h2>Web Developer</h2>
+
+            <p>
+                Welcome to my personal portfolio website.
+                I am passionate about designing websites
+                and learning new technologies.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        <div class="home-image">
+            <img src="profile.jpg" alt="My Profile Photo">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="heading">About Me</h2>
+
+        <p>
+            Hello! My name is Your Name. I am a student
+            and aspiring web developer.
+
+            I have knowledge of HTML, CSS, JavaScript,
+            PHP and MySQL. I enjoy creating websites
+            and developing creative projects.
+
+            My goal is to become a professional
+            web developer.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="heading">My Skills</h2>
+
+        <div class="skills-container">
+            <div class="skill">HTML</div>
+            <div class="skill">CSS</div>
+            <div class="skill">JavaScript</div>
+            <div class="skill">PHP</div>
+            <div class="skill">MySQL</div>
+            <div class="skill">Python</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="heading">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal portfolio website created
+                    using HTML and CSS.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>To-Do List App</h3>
+                <p>
+                    A task management application using
+                    HTML, CSS and JavaScript.
+                </p>
+            </div>
+
+            <div class="project-card">
+                <h3>Student Management System</h3>
+                <p>
+                    A student management project using
+                    PHP and MySQL.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="section">
+        <h2 class="heading">My Resume</h2>
+
+        <p>
+            Download my resume to know more about
+            my education, skills and experience.
+        </p>
+
+        <a href="resume.pdf" download class="btn">
+            Download Resume
+        </a>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="heading">Contact Me</h2>
+
+        <form id="contactForm">
+
+            <input type="text" id="name"
+                   placeholder="Enter Your Name" required>
+
+            <input type="email" id="email"
+                   placeholder="Enter Your Email" required>
+
+            <textarea id="message"
+                      placeholder="Enter Your Message"
+                      required></textarea>
+
+            <button type="submit" class="btn">
+                Send Message
+            </button>
+
+        </form>
+
+        <p id="formMessage"></p>
+
+        <div class="social-links">
+            <a href="https://github.com/" target="_blank">GitHub</a>
+            <a href="https://linkedin.com/" target="_blank">LinkedIn</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            &copy; 2026 Your Name. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- JavaScript File -->
+    <script src="script.js"></script>
+
+</body>
+</html>
